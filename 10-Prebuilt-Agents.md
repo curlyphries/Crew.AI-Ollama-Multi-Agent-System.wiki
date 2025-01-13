@@ -1,121 +1,26 @@
-Below is an **introductory guide** to the **10 agents** that you can integrate into your **Crew.ai Ollama Multi-Agent System**. Each agent brings new functionality for personal organization, creativity, well-being, and home management. You’ll find:
-
-1. A **brief description** of each agent’s purpose.  
-2. A **link** to the respective section where you can see more details on **how the agent works** (its purpose, potential use cases, and a code snippet to integrate it).
-
----
-
-# **Expanded Agents Overview**
+# Expanded Agents Overview
 
 ## Table of Contents
 
-1. [Household Chores Agent](#household-chores-agent)  
-2. [Diet & Meal Planning Agent](#diet--meal-planning-agent)  
-3. [Vision Board Agent](#vision-board-agent)  
-4. [Language Learning Agent](#language-learning-agent)  
-5. [Book Recommendation Agent](#book-recommendation-agent)  
-6. [Streaming Recommendation Agent](#streaming-recommendation-agent)  
-7. [Photo Management Agent](#photo-management-agent)  
-8. [Home Inventory Agent](#home-inventory-agent)  
-9. [Expense Report Agent](#expense-report-agent)  
-10. [Affirmation Agent](#affirmation-agent)
----
-
-## **1. Household Chores Agent**
-
-- **Description**: Organizes and assigns daily/weekly chores. Tracks status, due dates, and who’s responsible.  
-- **Purpose**: Keeps your household running smoothly without forgetting important tasks.  
-- **Learn More**: [[Jump to Household Chores Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#household-chores-agent)](#household-chores-agent)
+1. [[Household Chores Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#household-chores-agent)](#household-chores-agent)
+2. [[Diet & Meal Planning Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#diet--meal-planning-agent)](#diet--meal-planning-agent)
+3. [[Vision Board Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#vision-board-agent)](#vision-board-agent)
+4. [[Language Learning Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#language-learning-agent)](#language-learning-agent)
+5. [[Book Recommendation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#book-recommendation-agent)](#book-recommendation-agent)
+6. [[Streaming Recommendation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#streaming-recommendation-agent)](#streaming-recommendation-agent)
+7. [[Photo Management Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#photo-management-agent)](#photo-management-agent)
+8. [[Home Inventory Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#home-inventory-agent)](#home-inventory-agent)
+9. [[Expense Report Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#expense-report-agent)](#expense-report-agent)
+10. [[Affirmation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#affirmation-agent)](#affirmation-agent)
 
 ---
 
-## **2. Diet & Meal Planning Agent**
+## Household Chores Agent
 
-- **Description**: Generates weekly meal plans, stores recipes, and helps you track dietary preferences.  
-- **Purpose**: Simplifies cooking decisions, ensuring varied and healthy meals throughout the week.  
-- **Learn More**: [[Jump to Diet & Meal Planning Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#diet--meal-planning-agent)](#diet--meal-planning-agent)
+- **Description**: Organizes and assigns daily/weekly chores. Tracks status, due dates, and who’s responsible.
+- **Purpose**: Keeps your household running smoothly without forgetting important tasks.
 
----
-
-## **3. Vision Board Agent**
-
-- **Description**: Creates and manages “vision boards” to visualize life goals or inspirations.  
-- **Purpose**: Helps maintain motivation by collecting images, quotes, and affirmations in one place.  
-- **Learn More**: [[Jump to Vision Board Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#vision-board-agent)](#vision-board-agent)
-
----
-
-## **4. Language Learning Agent**
-
-- **Description**: Offers random vocabulary words, flashcard creation, and simple translations for select languages.  
-- **Purpose**: Encourages incremental learning and practice of a new language.  
-- **Learn More**: [[Jump to Language Learning Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#language-learning-agent)](#language-learning-agent)
-
----
-
-## **5. Book Recommendation Agent**
-
-- **Description**: Suggests books by genre, allows you to rate them, and stores your reading preferences.  
-- **Purpose**: Helps discover new favorites and keep track of your personal “to-read” or “have-read” list.  
-- **Learn More**: [[Jump to Book Recommendation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#book-recommendation-agent)](#book-recommendation-agent)
-
----
-
-## **6. Streaming Recommendation Agent**
-
-- **Description**: Proposes TV shows or movies from various streaming platforms (e.g., Netflix, Disney+, etc.) based on genre.  
-- **Purpose**: Makes entertainment choices easier and more varied.  
-- **Learn More**: [[Jump to Streaming Recommendation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#streaming-recommendation-agent)](#streaming-recommendation-agent)
-
----
-
-## **7. Photo Management Agent**
-
-- **Description**: Organizes photos by tags, date, or event name, with quick search functionality.  
-- **Purpose**: Prevents your personal photo collection from becoming an unmanageable mess.  
-- **Learn More**: [[Jump to Photo Management Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#photo-management-agent)](#photo-management-agent)
-
----
-
-## **8. Home Inventory Agent**
-
-- **Description**: Tracks home items (electronics, furniture, etc.) along with purchase dates, warranty info, or storage location.  
-- **Purpose**: Makes it easy to find items or reference essential info like warranty expirations.  
-- **Learn More**: [[Jump to Home Inventory Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#home-inventory-agent)](#home-inventory-agent)
-
----
-
-## **9. Expense Report Agent**
-
-- **Description**: Logs expenses by category and date, producing simple monthly or overall summaries.  
-- **Purpose**: Helps keep finances in check, offering a lightweight budgeting tool.  
-- **Learn More**: [[Jump to Expense Report Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#expense-report-agent)](#expense-report-agent)
-
----
-
-## **10. Affirmation Agent**
-
-- **Description**: Provides uplifting messages or positive statements to boost confidence and mood.  
-- **Purpose**: Delivers quick emotional support and motivation during a busy day.  
-- **Learn More**: [[Jump to Affirmation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/_new#affirmation-agent)](#affirmation-agent)
-
----
-
-# **Agent Details & Code Snippets**
-
-Below are the deeper explanations, use cases, and implementation details (including the **Crew.ai**-compatible code) for each of the 10 agents.
-
----
-
-## **Household Chores Agent**
-
-- **Purpose & Use Cases**:  
-  - Assigns household tasks (laundry, cleaning, dishes) to family members or roommates.  
-  - Tracks due dates and completion statuses.  
-  - Ensures no chore is forgotten.
-
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 from datetime import datetime
@@ -156,19 +61,15 @@ class HouseholdChoresAgent:
         session.setdefault("household_chores_agent", {}).update(self.chores)
         return response, session
 ```
-</details>
 
 ---
 
-## **Diet & Meal Planning Agent**
+## Diet & Meal Planning Agent
 
-- **Purpose & Use Cases**:  
-  - Generates a weekly meal plan with breakfast, lunch, and dinner suggestions.  
-  - Adds or modifies meals for specific days.  
-  - Great for those who want to maintain a structured, healthy diet.
+- **Description**: Generates weekly meal plans, stores recipes, and helps you track dietary preferences.
+- **Purpose**: Simplifies cooking decisions, ensuring varied and healthy meals throughout the week.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 import random
@@ -195,19 +96,15 @@ class DietMealPlanningAgent:
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-## **Vision Board Agent**
+## Vision Board Agent
 
-- **Purpose & Use Cases**:  
-  - Creates a digital “vision board” for goals, dreams, and inspirations.  
-  - Supports adding images/URLs and text notes for visual motivation.  
-  - Encourages consistent focus on personal aspirations.
+- **Description**: Creates and manages “vision boards” to visualize life goals or inspirations.
+- **Purpose**: Helps maintain motivation by collecting images, quotes, and affirmations in one place.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 from datetime import datetime
@@ -224,19 +121,15 @@ class VisionBoardAgent:
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-## **Language Learning Agent**
+## Language Learning Agent
 
-- **Purpose & Use Cases**:  
-  - Teaches random vocabulary from a chosen language (Spanish, French, etc.).  
-  - Supports flashcard creation and simple translation for known words.  
-  - Great for daily practice or brushing up on key phrases.
+- **Description**: Offers random vocabulary words, flashcard creation, and simple translations for select languages.
+- **Purpose**: Encourages incremental learning and practice of a new language.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 import random
@@ -257,19 +150,15 @@ class LanguageLearningAgent:
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-## **Book Recommendation Agent**
+## Book Recommendation Agent
 
-- **Purpose & Use Cases**:  
-  - Suggests books by genre (fantasy, sci-fi, romance, etc.)  
-  - Lets you rate books to create a personalized “read/want-to-read” list.  
-  - Ideal for discovering new reads and tracking your favorite authors.
+- **Description**: Suggests books by genre, allows you to rate them, and stores your reading preferences.
+- **Purpose**: Helps discover new favorites and keep track of your personal “to-read” or “have-read” list.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 import random
@@ -292,19 +181,15 @@ class BookRecommendationAgent:
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-## **Streaming Recommendation Agent**
+## Streaming Recommendation Agent
 
-- **Purpose & Use Cases**:  
-  - Suggests TV shows or movies on platforms like Netflix, Disney+, and Prime Video.  
-  - Provides random picks in a chosen genre (comedy, drama, etc.).  
-  - Great for deciding “what to watch tonight.”
+- **Description**: Proposes TV shows or movies from various streaming platforms based on genre.
+- **Purpose**: Makes entertainment choices easier and more varied.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 import random
@@ -326,19 +211,15 @@ class StreamingRecommendationAgent:
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-## **Photo Management Agent**
+## Photo Management Agent
 
-- **Purpose & Use Cases**:  
-  - Lets you tag and store photos by date, event, or custom keywords.  
-  - Quickly find or list images that match a certain tag.  
-  - Ideal for staying organized with personal photo collections.
+- **Description**: Organizes photos by tags, date, or event name, with quick search functionality.
+- **Purpose**: Prevents your personal photo collection from becoming an unmanageable mess.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 import os
@@ -352,23 +233,19 @@ class PhotoManagementAgent:
         keywords = ["photo", "gallery", "tag photo", "search photos", "organize photos"]
         return any(keyword in query.lower() for keyword in keywords)
 
-    def handle_query(self, query: str, session: dict) -> (str, dict):
+    def handle_query(self, query: str, session: dict):
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-## **Home Inventory Agent**
+## Home Inventory Agent
 
-- **Purpose & Use Cases**:  
-  - Logs important items around the house (electronics, furniture, etc.)  
-  - Tracks purchase dates, warranties, and item locations.  
-  - Useful for referencing details when replacing or servicing items.
+- **Description**: Tracks home items (electronics, furniture, etc.) along with purchase dates, warranty info, or storage location.
+- **Purpose**: Makes it easy to find items or reference essential info like warranty expirations.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 from datetime import datetime
@@ -381,23 +258,19 @@ class HomeInventoryAgent:
         keywords = ["inventory", "home item", "warranty", "where is", "track item"]
         return any(keyword in query.lower() for keyword in keywords)
 
-    def handle_query(self, query: str, session: dict) -> (str, dict):
+    def handle_query(self, query: str, session: dict):
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-## **Expense Report Agent**
+## Expense Report Agent
 
-- **Purpose & Use Cases**:  
-  - Records expenses by category (groceries, transport, etc.) and date.  
-  - Summarizes monthly or all-time spending.  
-  - Great for budgeting or quick cost overviews.
+- **Description**: Logs expenses by category and date, producing simple monthly or overall summaries.
+- **Purpose**: Helps keep finances in check, offering a lightweight budgeting tool.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 import math
@@ -411,22 +284,19 @@ class ExpenseReportAgent:
         keywords = ["expense", "report", "spend", "spent", "reimburse", "budget"]
         return any(keyword in query.lower() for keyword in keywords)
 
-    def handle_query(self, query: str, session: dict) -> (str, dict):
+    def handle_query(self, query: str, session: dict):
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-## **Affirmation Agent**
+## Affirmation Agent
 
-- **Purpose & Use Cases**:  
-  - Delivers positive statements or “mantras” for stress relief and confidence.  
-  - Perfect for a quick emotional pick-me-up or daily routine.  
+- **Description**: Provides uplifting messages or positive statements to boost confidence and mood.
+- **Purpose**: Delivers quick emotional support and motivation during a busy day.
 
-<details>
-<summary><strong>Implementation (Code Snippet)</strong></summary>
+### Implementation
 
 ```python
 import random
@@ -444,20 +314,19 @@ class AffirmationAgent:
         keywords = ["affirmation", "positive", "encourage me", "feel better", "self esteem"]
         return any(keyword in query.lower() for keyword in keywords)
 
-    def handle_query(self, query: str, session: dict) -> (str, dict):
+    def handle_query(self, query: str, session: dict):
         # Implementation...
         pass
 ```
-</details>
 
 ---
 
-# **Wrapping Up**
+# Wrapping Up
 
 With these agents, your **Crew.ai Ollama Multi-Agent System** gains even more versatility—covering household chores, meal planning, personal inspiration, language practice, entertainment recommendations, photo organization, home inventory, finances, and daily affirmations.
 
-1. Pick and choose **which agents** you want to enable in `multi_agent_config.yaml`.  
-2. Add their **imports** and **instantiations** to your **AgentManager**.  
+1. Pick and choose **which agents** you want to enable in `multi_agent_config.yaml`.
+2. Add their **imports** and **instantiations** to your **AgentManager**.
 3. Interact via your standard **POST /agent** API route, sending queries like, “Add chore ‘Laundry’ assigned to Bob,” or “Teach me some Spanish.”
 
 **Enjoy building your enhanced personal assistant system!** Feel free to modify the code, add features, or adapt these agents to suit your specific needs.
