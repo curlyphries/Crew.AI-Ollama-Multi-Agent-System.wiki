@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. [[Household Chores Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#household-chores-agent)](#household-chores-agent)
+1. [[Household Chores Agent]
 2. [[Diet & Meal Planning Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#diet-meal-planning-agent)](#diet-meal-planning-agent)
 3. [[Vision Board Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#vision-board-agent)](#vision-board-agent)
 4. [[Language Learning Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#language-learning-agent)](#language-learning-agent)
