@@ -2,16 +2,16 @@
 
 ## Table of Contents
 
-1. [[Household Chores Agent]
-2. [[Diet & Meal Planning Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#diet-meal-planning-agent)](#diet-meal-planning-agent)
-3. [[Vision Board Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#vision-board-agent)](#vision-board-agent)
-4. [[Language Learning Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#language-learning-agent)](#language-learning-agent)
-5. [[Book Recommendation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#book-recommendation-agent)](#book-recommendation-agent)
-6. [[Streaming Recommendation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#streaming-recommendation-agent)](#streaming-recommendation-agent)
-7. [[Photo Management Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#photo-management-agent)](#photo-management-agent)
-8. [[Home Inventory Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#home-inventory-agent)](#home-inventory-agent)
-9. [[Expense Report Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#expense-report-agent)](#expense-report-agent)
-10. [[Affirmation Agent](https://github.com/curlyphries/Crew.AI-Ollama-Multi-Agent-System/wiki/10-Prebuilt-Agents/_edit#affirmation-agent)](#affirmation-agent)
+1. [Household Chores Agent](#household-chores-agent)
+2. [Diet & Meal Planning Agent](#diet-meal-planning-agent)
+3. [Vision Board Agent](#vision-board-agent)
+4. [Language Learning Agent](#language-learning-agent)
+5. [Book Recommendation Agent](#book-recommendation-agent)
+6. [Streaming Recommendation Agent](#streaming-recommendation-agent)
+7. [Photo Management Agent](#photo-management-agent)
+8. [Home Inventory Agent](#home-inventory-agent)
+9. [Expense Report Agent](#expense-report-agent)
+10. [Affirmation Agent](#affirmation-agent)
 
 ---
 
